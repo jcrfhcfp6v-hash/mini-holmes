@@ -1,0 +1,8 @@
+print("\033[96m========================================\033[0m")
+print("\033[92m          WEB STRESS TEST PRO\033[0m")
+print("\033[96m========================================\033[0m")
+print("\033[92m[+] SYSTEM STATUS: ONLINE\033[0m")
+print("[+] PERFORMANCE MONITOR")
+print("[+] HTTP ANALYSIS")
+print("[+] RESPONSE GRAPH")
+print("========================================")
